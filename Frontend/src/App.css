@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* in your CSS file or <style> */
+.custom-checkbox {
+    width: 1.2rem;
+    height: 1.2rem;
+    background-color: white;
+    /* your base background */
+    border-radius: 0.25rem;
+    border: 1px solid #d1d5db;
+    appearance: none;
+    /* remove default checkbox */
+    display: inline-grid;
+    place-content: center;
+    cursor: pointer;
+}
+
+.slick-prev, 
+.slick-next {
+  display: block !important; 
+  z-index: 10;
+}
+
+button{
+    cursor: pointer;
+}
+
+/* Remove default slick arrow background */
+.slick-prev:before,
+.slick-next:before {
+  content: '' !important;
+}
+
+.custom-checkbox::before {
+    content: "✔";
+    color: blue;
+    /* your tick color */
+    font-size: 0.75rem;
+    opacity: 0;
+    /* hide by default */
+}
+
+.custom-checkbox:checked::before {
+    opacity: 1;
+    /* show tick when checked */
+}
+
+
+@keyframes slideInFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0%);
+    }
+}
+
+@keyframes slideOutToRight {
+    from {
+        opacity: 1;
+        transform: translateX(0%);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+}
+
+.animate-slide-in-left {
+    animation: slideInFromLeft 0.4s ease-out forwards;
+}
+
+.animate-slide-out-right {
+    animation: slideOutToRight 0.4s ease-in forwards;
+}
+
+@keyframes slide-in-left {
+    0% {
+        opacity: 0;
+        transform: translateX(50%);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0%);
+    }
+}
+
+@keyframes slide-out-right {
+    0% {
+        opacity: 1;
+        transform: translateX(0%);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateX(50%);
+    }
+}
+
+.animate-slide-in-left {
+    animation: slide-in-left 0.4s ease-in-out forwards;
+}
+
+.animate-slide-out-right {
+    animation: slide-out-right 0.4s ease-in-out forwards;
+}

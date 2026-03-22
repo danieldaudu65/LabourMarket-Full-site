@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Secure keys folder
+Backend/secure_keys/
+
+# Ignore specific SVG assets that contain secrets
+Frontend/src/assets/Favourite/fbg.svg
+Frontend/src/assets/ban.svg
+Frontend/src/assets/cb.svg
+Frontend/src/assets/settings/sbg.svg
+Frontend/src/assets/su3.svg
+
+Frontend/src/assets/
